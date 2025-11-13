@@ -1,0 +1,20 @@
+{
+  "name": "adm-admin",
+  "version": "1.0.0",
+  "main": "create-company.js",
+  "scripts": {
+    "create-company": "node create-company.js",
+    "create-user": "node create-user.js",
+    "create-superadmin": "node create-superadmin.js",
+    "start-server": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "firebase-admin": "^11.11.1",
+    "helmet": "^8.1.0",
+    "minimist": "^1.2.8"
+  }
+}
